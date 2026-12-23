@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Knowledge Base · OceanEdu MY</title>
+  <meta name="description" content="Learn what marine litter is, where it comes from, why it harms marine life and people — and what solutions exist.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="knowledge">
+
+<header class="site-header">
+  <div class="container nav-bar">
+    <a class="brand" href="index.html" aria-label="OceanEdu MY home">
+      <span class="brand-mark">
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path d="M3.2 14.6c2.4-4.1 5.7-6 9.6-6 2.6 0 4.6.8 6.2 2.2-.4 3.3-3.1 6.4-7.4 6.4H3.2z" fill="#fff" opacity=".95"/>
+          <path d="M19 10.6c1.3-.9 2.2-2.1 2.6-3.7-1.7.2-3.1.8-4.2 1.9" stroke="#fff" stroke-width="1.6" stroke-linecap="round"/>
+          <circle cx="8.2" cy="13.3" r="1" fill="#0a7c93"/>
+        </svg>
+      </span>
+      <span class="brand-text">OceanEdu<span>MY</span></span>
+    </a>
+    <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="primary-nav">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav-links" id="primary-nav" aria-label="Main navigation">
+      <a class="nav-link" data-nav="home" href="index.html">Home</a>
+      <a class="nav-link" data-nav="knowledge" href="knowledge.html">Knowledge</a>
+      <a class="nav-link" data-nav="cases" href="cases.html">Local Cases</a>
+      <a class="nav-link" data-nav="quiz" href="quiz.html">Quiz</a>
+      <a class="nav-link" data-nav="data" href="data.html">Data</a>
+      <a class="nav-link" data-nav="action" href="action.html">Action Guide</a>
+      <a class="nav-link" data-nav="resources" href="resources.html">Resources</a>
+      <a class="btn btn--primary btn--small nav-cta" href="quiz.html">Take the Quiz</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="page-hero">
+    <div class="bubbles" aria-hidden="true"></div>
+    <div class="container">
+      <nav class="crumbs" aria-label="Breadcrumb">
+        <a href="index.html">Home</a><span class="sep">/</span><span>Knowledge Base</span>
+      </nav>
+      <h1>Marine litter, explained simply.</h1>
+      <p>From the definition to the deep dive — the basics, the sources, the hazards and the solutions. Tap any card to read more, or search for a topic.</p>
+    </div>
+    <span class="hero-emoji" aria-hidden="true">📚</span>
+    <div class="wave-bottom" aria-hidden="true">
+      <svg viewBox="0 0 1440 90" preserveAspectRatio="none"><path d="M0 40c120 20 240-20 360 0s240 30 360 10 240-30 360-10 240 20 360 0v50H0z" fill="#f1fbfd"/></svg>
+    </div>
+  </section>
+
+  <!-- ============ TOPIC CARDS ============ -->
+  <section class="section" id="topics">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Knowledge cards</span>
+        <h2>Choose a topic to explore</h2>
+        <p>Use the search box or filter by theme. Click a card to expand the full explanation.</p>
+      </div>
+
+      <div class="kb-toolbar reveal">
+        <label class="search-box">
+          <span class="sr-only">Search knowledge topics</span>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+          <input class="search-input" id="kbSearch" type="search" placeholder="Search topics, e.g. microplastics…" autocomplete="off">
+        </label>
+        <div class="chips" id="kbChips" role="group" aria-label="Filter topics by category"></div>
+      </div>
+
+      <div class="kb-grid" id="kbGrid" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <!-- ============ PHOTO EVIDENCE ============ -->
+  <section class="section-tight photo-band">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Evidence in pictures</span>
+        <h2>What marine litter does, in real photographs</h2>
+        <p>Words only go so far. These freely licensed photos show the hazards you have just read about.</p>
+      </div>
+      <div class="photo-grid">
+        <figure class="photo-card reveal">
+          <img src="assets/img/turtle-necropsy-plastic.jpg" alt="A white examination board showing pieces of balloon, plastic film and other man-made debris found inside a green sea turtle" loading="lazy">
+          <figcaption><strong>Found inside a turtle</strong>Pieces of balloon, hard plastic and soft plastic taken from the digestive tract of a stranded green sea turtle. Turtles mistake floating plastic for food.<span class="photo-credit">Photo: U.S. Fish and Wildlife Service / Wikimedia Commons · Public domain</span></figcaption>
+        </figure>
+        <figure class="photo-card reveal" data-delay="1">
+          <img src="assets/img/plastic-straw.jpg" alt="A single blue plastic drinking straw lying on wet beach sand" loading="lazy">
+          <figcaption><strong>One straw at a time</strong>A blue plastic straw found on a beach in Seaside, Oregon, during a volunteer clean-up. Small single-use items like this add up fast — and are easy to refuse.<span class="photo-credit">Photo: Ocean Blue Project / Wikimedia Commons · CC BY-SA 4.0</span></figcaption>
+        </figure>
+        <figure class="photo-card reveal" data-delay="2">
+          <img src="assets/img/fishing-net-beach.jpg" alt="A green fishing net and rope washed up on sand at the Skeleton Coast, Namibia" loading="lazy">
+          <figcaption><strong>Ghost gear</strong>A fishing net washed up on a beach in Namibia. Nets and ropes lost at sea can go on trapping fish, birds and turtles for years.<span class="photo-credit">Photo: LBM1948 / Wikimedia Commons · CC BY-SA 4.0</span></figcaption>
+        </figure>
+        <figure class="photo-card reveal" data-delay="3">
+          <img src="assets/img/mangrove-plastic.jpg" alt="Plastic bottles trapped among the roots and stems of a mangrove forest" loading="lazy">
+          <figcaption><strong>Trapped in the mangroves</strong>Plastic bottles caught in a mangrove forest in Qatif, Saudi Arabia. Mangrove roots slow the water — and the litter flowing in with it.<span class="photo-credit">Photo: AhmadElq / Wikimedia Commons · CC BY-SA 4.0</span></figcaption>
+        </figure>
+      </div>
+      <p class="photo-note">Photographs are from Wikimedia Commons under the licences shown. They illustrate the hazards described above; they are not images of Malaysian sites.</p>
+    </div>
+  </section>
+
+  <!-- ============ TIMELINE ============ -->
+  <section class="section section--tint">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Close-up</span>
+        <h2>The journey of one plastic bottle</h2>
+        <p>Ten minutes of use. Hundreds of years of aftermath. Follow the bottle from your hand to the sea — and back onto your plate.</p>
+      </div>
+      <div class="timeline" id="kbTimeline"></div>
+    </div>
+  </section>
+
+  <!-- ============ FAQ + GLOSSARY ============ -->
+  <section class="section">
+    <div class="container">
+      <div class="grid-2" style="align-items: start; gap: 2.4rem;">
+        <div class="reveal">
+          <div class="section-head" style="margin-bottom: 1.4rem;">
+            <span class="eyebrow">Frequently asked</span>
+            <h2 style="font-size: 1.75rem;">Questions we hear a lot</h2>
+          </div>
+          <div class="faq" id="kbFaq"></div>
+        </div>
+        <div class="reveal" data-delay="1">
+          <div class="section-head" style="margin-bottom: 1.4rem;">
+            <span class="eyebrow">Mini glossary</span>
+            <h2 style="font-size: 1.75rem;">Words you will meet</h2>
+          </div>
+          <div class="glossary" id="kbGlossary" style="grid-template-columns: 1fr 1fr;"></div>
+        </div>
+      </div>
+
+      <div style="margin-top: 3rem; text-align: center;" class="reveal">
+        <a class="btn btn--dark" href="cases.html">Next: see it on Malaysian shores
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a class="brand" href="index.html" aria-label="OceanEdu MY home">
+          <span class="brand-mark">
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M3.2 14.6c2.4-4.1 5.7-6 9.6-6 2.6 0 4.6.8 6.2 2.2-.4 3.3-3.1 6.4-7.4 6.4H3.2z" fill="#fff" opacity=".95"/>
+              <path d="M19 10.6c1.3-.9 2.2-2.1 2.6-3.7-1.7.2-3.1.8-4.2 1.9" stroke="#fff" stroke-width="1.6" stroke-linecap="round"/>
+              <circle cx="8.2" cy="13.3" r="1" fill="#0a7c93"/>
+            </svg>
+          </span>
+          <span class="brand-text">OceanEdu<span>MY</span></span>
+        </a>
+        <p>An interactive educational website about marine litter for Malaysian youth — because a cleaner ocean starts with understanding.</p>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul class="footer-links">
+          <li><a href="knowledge.html">Knowledge Base</a></li>
+          <li><a href="cases.html">Local Cases</a></li>
+          <li><a href="quiz.html">Interactive Quiz</a></li>
+          <li><a href="data.html">Data Visualisation</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Take Action</h4>
+        <ul class="footer-links">
+          <li><a href="action.html">Action Guide</a></li>
+          <li><a href="resources.html">Resource Centre</a></li>
+          <li><a href="action.html#pledge">Take the Pledge</a></li>
+          <li><a href="data.html#sources">Data Sources</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>SDG 14 · Life Below Water</h4>
+        <div class="sdg-badge">
+          <span class="sdg-num">14</span>
+          <div>
+            <strong>Life Below Water</strong>
+            <p>Conserve and sustainably use the oceans, seas and marine resources for sustainable development.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span data-year>2026</span> OceanEdu MY · Interactive marine litter education for Malaysian youth.</span>
+      <span>Figures are educational estimates — see <a href="data.html#sources">data sources</a>.</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" aria-label="Back to top">
+  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
+</button>
+
+<script src="assets/js/data-knowledge.js"></script>
+<script src="assets/js/knowledge.js"></script>
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>

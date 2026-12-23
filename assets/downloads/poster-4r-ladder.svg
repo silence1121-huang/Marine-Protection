@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 850" width="600" height="850" role="img" aria-label="Infographic: the 4R ladder — refuse, reduce, reuse, recycle">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#031d30"/>
+      <stop offset="0.55" stop-color="#075985"/>
+      <stop offset="1" stop-color="#0fa79f"/>
+    </linearGradient>
+    <linearGradient id="s1" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0fb5a6"/><stop offset="1" stop-color="#3fe0d0"/></linearGradient>
+    <linearGradient id="s2" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0b9aa8"/><stop offset="1" stop-color="#2cc4b3"/></linearGradient>
+    <linearGradient id="s3" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0b7aa5"/><stop offset="1" stop-color="#1596c0"/></linearGradient>
+    <linearGradient id="s4" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0a5f86"/><stop offset="1" stop-color="#0f7d8f"/></linearGradient>
+  </defs>
+  <rect width="600" height="850" fill="url(#bg)"/>
+  <circle cx="540" cy="70" r="130" fill="#ffffff" opacity="0.05"/>
+  <circle cx="50" cy="800" r="140" fill="#ffffff" opacity="0.05"/>
+
+  <text x="50" y="66" font-family="Poppins, Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="3" fill="#3fe0d0">OCEANEDU MY · INFOGRAPHIC 02</text>
+  <text x="50" y="124" font-family="Poppins, Segoe UI, Arial, sans-serif" font-size="44" font-weight="700" fill="#ffffff">The 4R Ladder</text>
+  <text x="50" y="160" font-family="Poppins, Segoe UI, Arial, sans-serif" font-size="16" fill="#d7f3f6" opacity="0.9">Start at the top — recycling is the last step, not the first.</text>
+  <rect x="50" y="180" width="120" height="4" rx="2" fill="#ffe9a6"/>
+
+  <!-- step 1 -->
+  <rect x="50" y="225" width="500" height="118" rx="26" fill="url(#s1)"/>
+  <circle cx="106" cy="284" r="30" fill="#03343a"/>
+  <text x="106" y="295" text-anchor="middle" font-family="Poppins, Segoe UI, Arial, sans-serif" font-size="30" font-weight="700" fill="#ffffff">1</text>
+  <text x="156" y="272" font-family="Poppins, Segoe UI, Arial, sans-serif" font-size="27" font-weight="700" fill="#03343a">REFUSE</text>
+  <text x="156" y="300" font-family="Poppins, Segoe UI, Arial, sans-serif" font-size="14.5" fill="#043b44">Say “no, thank you” to what you don’t need:</text>
+  <text x="156" y="320" font-family="Poppins, Segoe UI, Arial, sans-serif" font-size="14.5" fill="#043b44">straws, bags, cutlery, extra packaging.</text>
+
+  <!-- step 2 -->
+  <rect x="50" y="360" width="500" height="118" rx="26" fill="url(#s2)"/>
+  <circle cx="106" cy="419" r="30" fill="#03343a"/>
+  <text x="106" y="430" text-anchor="middle" font-family="Poppins, Segoe UI, Arial, sans-serif" font-size="30" font-weight="700" fill="#ffffff">2</text>
+  <text x="156" y="407" font-family="Poppins, Segoe UI, Arial, sans-serif" font-size="27" font-weight="700" fill="#ffffff">REDUCE</text>
+  <text x="156" y="435" font-family="Poppins, Segoe UI, Arial, sans-serif" font-size="14.5" fill="#ffffff" opacity="0.92">Buy less single-use stuff in the first place, and</text>
+  <text x="156" y="455" font-family="Poppins, Segoe UI, Arial, sans-serif" font-size="14.5" fill="#ffffff" opacity="0.92">choose products with less packaging.</text>
+
+  <!-- step 3 -->
+  <rect x="50" y="495" width="500" height="118" rx="26" fill="url(#s3)"/>
+  <circle cx="106" cy="554" r="30" fill="#032233"/>
+  <text x="106" y="565" text-anchor="middle" font-family="Poppins, Segoe UI, Arial, sans-serif" font-size="30" font-weight="700" fill="#ffffff">3</text>
+  <text x="156" y="542" font-family="Poppins, Segoe UI, Arial, sans-serif" font-size="27" font-weight="700" fill="#ffffff">REUSE</text>
+  <text x="156" y="570" font-family="Poppins, Segoe UI, Arial, sans-serif" font-size="14.5" fill="#ffffff" opacity="0.92">Carry a bottle, a bag and a container. Use them</text>
+  <text x="156" y="590" font-family="Poppins, Segoe UI, Arial, sans-serif" font-size="14.5" fill="#ffffff" opacity="0.92">again and again until they wear out.</text>
+
+  <!-- step 4 -->
+  <rect x="50" y="630" width="500" height="118" rx="26" fill="url(#s4)"/>
+  <circle cx="106" cy="689" r="30" fill="#031c2b"/>
+  <text x="106" y="700" text-anchor="middle" font-family="Poppins, Segoe UI, Arial, sans-serif" font-size="30" font-weight="700" fill="#ffffff">4</text>
+  <text x="156" y="677" font-family="Poppins, Segoe UI, Arial, sans-serif" font-size="27" font-weight="700" fill="#ffffff">RECYCLE</text>
+  <text x="156" y="705" font-family="Poppins, Segoe UI, Arial, sans-serif" font-size="14.5" fill="#ffffff" opacity="0.92">Clean and sort what is left — so it becomes</text>
+  <text x="156" y="725" font-family="Poppins, Segoe UI, Arial, sans-serif" font-size="14.5" fill="#ffffff" opacity="0.92">new material instead of litter.</text>
+
+  <text x="50" y="790" font-family="Poppins, Segoe UI, Arial, sans-serif" font-size="13" fill="#d7f3f6" opacity="0.85">The ladder works from the top: the best plastic is the plastic you never needed.</text>
+  <text x="50" y="812" font-family="Poppins, Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#ffffff">OceanEdu MY · Action Guide · SDG 14 Life Below Water</text>
+</svg>

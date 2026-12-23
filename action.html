@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Action Guide · OceanEdu MY</title>
+  <meta name="description" content="Everyday habits that cut plastic waste, a personal impact calculator, an ocean pledge and Malaysian organisations you can join.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="action">
+
+<header class="site-header">
+  <div class="container nav-bar">
+    <a class="brand" href="index.html" aria-label="OceanEdu MY home">
+      <span class="brand-mark">
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path d="M3.2 14.6c2.4-4.1 5.7-6 9.6-6 2.6 0 4.6.8 6.2 2.2-.4 3.3-3.1 6.4-7.4 6.4H3.2z" fill="#fff" opacity=".95"/>
+          <path d="M19 10.6c1.3-.9 2.2-2.1 2.6-3.7-1.7.2-3.1.8-4.2 1.9" stroke="#fff" stroke-width="1.6" stroke-linecap="round"/>
+          <circle cx="8.2" cy="13.3" r="1" fill="#0a7c93"/>
+        </svg>
+      </span>
+      <span class="brand-text">OceanEdu<span>MY</span></span>
+    </a>
+    <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="primary-nav">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav-links" id="primary-nav" aria-label="Main navigation">
+      <a class="nav-link" data-nav="home" href="index.html">Home</a>
+      <a class="nav-link" data-nav="knowledge" href="knowledge.html">Knowledge</a>
+      <a class="nav-link" data-nav="cases" href="cases.html">Local Cases</a>
+      <a class="nav-link" data-nav="quiz" href="quiz.html">Quiz</a>
+      <a class="nav-link" data-nav="data" href="data.html">Data</a>
+      <a class="nav-link" data-nav="action" href="action.html">Action Guide</a>
+      <a class="nav-link" data-nav="resources" href="resources.html">Resources</a>
+      <a class="btn btn--primary btn--small nav-cta" href="quiz.html">Take the Quiz</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="page-hero">
+    <div class="bubbles" aria-hidden="true"></div>
+    <div class="container">
+      <nav class="crumbs" aria-label="Breadcrumb">
+        <a href="index.html">Home</a><span class="sep">/</span><span>Action Guide</span>
+      </nav>
+      <h1>Small habits. A cleaner sea.</h1>
+      <p>Marine litter is a big problem, but the first step is small enough to take today. Tick off daily habits, see how much plastic you can keep out of the ocean, and find people to do it with.</p>
+    </div>
+    <span class="hero-emoji" aria-hidden="true">🌱</span>
+    <div class="wave-bottom" aria-hidden="true">
+      <svg viewBox="0 0 1440 90" preserveAspectRatio="none"><path d="M0 40c120 20 240-20 360 0s240 30 360 10 240-30 360-10 240 20 360 0v50H0z" fill="#f1fbfd"/></svg>
+    </div>
+  </section>
+
+  <!-- ============ CHECKLIST + CALCULATOR + PLEDGE ============ -->
+  <section class="section" id="daily">
+    <div class="container">
+      <div class="action-layout">
+
+        <!-- DAILY CHECKLIST -->
+        <div class="panel reveal">
+          <h3>Your daily ocean-friendly checklist</h3>
+          <p class="panel-sub">Tick what you have already done today. Your ticks stay saved on this device, so you can come back tomorrow and keep going.</p>
+          <div class="check-progress">
+            <div class="ring" id="checkRing" style="--p: 0" role="img" aria-label="Checklist progress"><span id="checkPct">0%</span></div>
+            <p><strong id="checkTitle">0 of 12 done</strong><span id="checkMsg">Tick what you already did today.</span></p>
+          </div>
+          <div id="checklist"></div>
+        </div>
+
+        <!-- SIDE -->
+        <div class="action-side">
+
+          <!-- IMPACT CALCULATOR -->
+          <div class="panel reveal" data-delay="1" id="calculator">
+            <h3>Your yearly impact calculator</h3>
+            <p class="panel-sub">Drag the sliders to match how much single-use plastic you use in a week.</p>
+
+            <div class="calc-row">
+              <label for="calcBottles">Plastic bottles per week <output id="outBottles">5</output></label>
+              <input type="range" id="calcBottles" min="0" max="30" step="1" value="5">
+            </div>
+            <div class="calc-row">
+              <label for="calcCups">Takeaway cups &amp; food containers per week <output id="outCups">4</output></label>
+              <input type="range" id="calcCups" min="0" max="25" step="1" value="4">
+            </div>
+            <div class="calc-row">
+              <label for="calcBags">Plastic bags per week <output id="outBags">5</output></label>
+              <input type="range" id="calcBags" min="0" max="30" step="1" value="5">
+            </div>
+            <div class="calc-row">
+              <label for="calcStraws">Plastic straws &amp; cutlery per week <output id="outStraws">3</output></label>
+              <input type="range" id="calcStraws" min="0" max="30" step="1" value="3">
+            </div>
+
+            <div class="calc-total" aria-live="polite">
+              <div class="big"><span id="calcItems">0</span> <small>items a year</small></div>
+              <small>about <strong id="calcKg">0</strong> kg of single-use plastic you could avoid</small>
+            </div>
+            <p class="calc-note">Estimates use average item weights (bottle ≈ 28 g, cup/container ≈ 20 g, bag ≈ 5 g, straw/cutlery ≈ 4 g). They are indicative — the real win is every item you simply never need.</p>
+          </div>
+
+          <!-- PLEDGE -->
+          <div class="pledge-card reveal" data-delay="2" id="pledge">
+            <h3>Take the Ocean Pledge 🌊</h3>
+            <p>“I pledge to refuse unnecessary single-use plastic, bring my own bottle and bag, and keep my corner of Malaysia clean.”</p>
+            <div class="pledge-actions">
+              <button class="btn btn--primary" id="pledgeBtn" type="button">I take the pledge</button>
+            </div>
+            <div class="pledge-signed" id="pledgeSigned">You took the pledge — thank you! Your promise is saved on this device.</div>
+            <div class="pledge-stats">
+              <span><strong id="pledgeCount">0</strong> pledges recorded on this device</span>
+              <span><strong>1</strong> person it takes to start</span>
+            </div>
+            <p class="calc-note">This is a prototype website: pledges are stored only in your own browser and are not sent anywhere.</p>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 4R LADDER ============ -->
+  <section class="section section-alt" id="4r">
+    <div class="container">
+      <div class="section-head center reveal">
+        <span class="eyebrow">The 4R ladder</span>
+        <h2>Start from the top, not the bottom</h2>
+        <p>Most people jump straight to recycling. But recycling is the last option — the first three steps prevent the waste before it exists.</p>
+      </div>
+      <div class="tip-grid cols-4">
+        <div class="tip-card reveal">
+          <span class="tip-emoji" aria-hidden="true">🚫</span>
+          <span class="res-badge">Step 1</span>
+          <h3>Refuse</h3>
+          <p>Say “no, thank you” to what you don’t need: straws, bags, cutlery, extra packaging.</p>
+        </div>
+        <div class="tip-card reveal" data-delay="1">
+          <span class="tip-emoji" aria-hidden="true">📉</span>
+          <span class="res-badge">Step 2</span>
+          <h3>Reduce</h3>
+          <p>Buy less single-use stuff in the first place, and choose products with less packaging.</p>
+        </div>
+        <div class="tip-card reveal" data-delay="2">
+          <span class="tip-emoji" aria-hidden="true">♻️</span>
+          <span class="res-badge">Step 3</span>
+          <h3>Reuse</h3>
+          <p>Carry a bottle, a bag and a container. Use them again and again until they wear out.</p>
+        </div>
+        <div class="tip-card reveal" data-delay="3">
+          <span class="tip-emoji" aria-hidden="true">🔄</span>
+          <span class="res-badge">Step 4</span>
+          <h3>Recycle</h3>
+          <p>Clean and sort what is left — so it becomes new material instead of litter.</p>
+        </div>
+      </div>
+      <p class="calc-note reveal" style="text-align:center;margin-top:1rem;">Note: the 4R ladder puts refuse first and recycle last — the opposite of how most of us were taught.</p>
+    </div>
+  </section>
+
+  <!-- ============ MORE TIPS ============ -->
+  <section class="section" id="tips">
+    <div class="container">
+      <div class="section-head center reveal">
+        <span class="eyebrow">More ways to cut plastic</span>
+        <h2>Little swaps that add up</h2>
+        <p>You don’t have to change everything at once. Pick one swap this week and make it a habit.</p>
+      </div>
+      <div class="tip-grid">
+        <div class="tip-card reveal">
+          <span class="tip-emoji" aria-hidden="true">🍜</span>
+          <h3>Eat in or bring a container</h3>
+          <p>Dine in at the mamak instead of tapau, or bring your own box for leftovers. You skip styrofoam, plastic bags and cutlery in one go.</p>
+        </div>
+        <div class="tip-card reveal" data-delay="1">
+          <span class="tip-emoji" aria-hidden="true">🥤</span>
+          <h3>Refill, don’t rebuy</h3>
+          <p>Carry a reusable bottle and refill at water stations. Many campus and café refill points are free — and it saves money too.</p>
+        </div>
+        <div class="tip-card reveal" data-delay="2">
+          <span class="tip-emoji" aria-hidden="true">🧴</span>
+          <h3>Switch to refills and bars</h3>
+          <p>Choose refill pouches for detergent and shampoo, or solid soap and shampoo bars wrapped in paper instead of plastic.</p>
+        </div>
+        <div class="tip-card reveal">
+          <span class="tip-emoji" aria-hidden="true">🛍️</span>
+          <h3>Keep a bag in your bag</h3>
+          <p>Fold a small reusable bag into your backpack or handbag. Having it with you is the hardest part — the rest is easy.</p>
+        </div>
+        <div class="tip-card reveal" data-delay="1">
+          <span class="tip-emoji" aria-hidden="true">🎉</span>
+          <h3>Low-waste celebrations</h3>
+          <p>For birthdays, club events and open days: reusable plates and cups, refillable drinks, paper or cloth decorations instead of balloons.</p>
+        </div>
+        <div class="tip-card reveal" data-delay="2">
+          <span class="tip-emoji" aria-hidden="true">🧹</span>
+          <h3>Pick up three pieces</h3>
+          <p>Wherever you walk — beach, park, campus, bus stop — pick up three pieces of litter. Small, regular, contagious.</p>
+        </div>
+      </div>
+      <div class="callout reveal warn" style="margin-top:1.6rem;">
+        <span class="callout-icon" aria-hidden="true">⚠️</span>
+        <div>
+          <strong>Safety first when cleaning up</strong>
+          <p>Wear gloves, never touch sharp glass, syringes or medical waste, wash your hands afterwards, and join organised clean-ups on beaches rather than climbing onto rocks alone.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CLEAN-UP PHOTO ============ -->
+  <section class="section-tight" style="padding-top: 10px; padding-bottom: 30px;">
+    <div class="container">
+      <figure class="photo-feature reveal">
+        <img src="assets/img/beach-cleanup-volunteers.jpg" alt="Volunteers in white T-shirts filling sacks and buckets during a beach clean-up in Oregon" loading="lazy">
+        <figcaption>
+          <strong>Small acts add up.</strong> Volunteers during a beach clean-up in Oregon, USA. You do not need to organise a whole event to start — gloves, a reusable bag and twenty minutes on your nearest beach already count.
+          <span class="photo-credit">Photo: Ocean Blue Project, Inc. / Wikimedia Commons · CC BY-SA 4.0</span>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ============ ORGANISATIONS ============ -->
+  <section class="section section-alt" id="organisations">
+    <div class="container">
+      <div class="section-head center reveal">
+        <span class="eyebrow">Join the movement</span>
+        <h2>Organisations working for Malaysia’s coasts</h2>
+        <p>These groups run clean-ups, reef surveys, mangrove planting and education programmes. Search their names online for the latest volunteer schedules and nearest chapters.</p>
+      </div>
+      <div class="org-grid">
+        <div class="org-card reveal">
+          <div class="org-top"><span class="org-emoji" aria-hidden="true">🌿</span><span class="org-type">Environmental NGO</span></div>
+          <h4>Malaysian Nature Society (MNS)</h4>
+          <p>Malaysia’s oldest environmental organisation, with branches across the country. They organise coastal clean-ups, nature walks and volunteer programmes for students and the public.</p>
+        </div>
+        <div class="org-card reveal" data-delay="1">
+          <div class="org-top"><span class="org-emoji" aria-hidden="true">🐠</span><span class="org-type">Marine conservation</span></div>
+          <h4>Reef Check Malaysia</h4>
+          <p>Works with local communities, dive operators and schools to protect coral reefs and islands — including reef health surveys and island waste management programmes.</p>
+        </div>
+        <div class="org-card reveal" data-delay="2">
+          <div class="org-top"><span class="org-emoji" aria-hidden="true">🏖️</span><span class="org-type">Volunteer movement</span></div>
+          <h4>Trash Hero</h4>
+          <p>A global volunteer movement with chapters across Malaysia. Weekly, family-friendly beach and neighbourhood clean-ups, often with reusable bags and gloves provided.</p>
+        </div>
+        <div class="org-card reveal">
+          <div class="org-top"><span class="org-emoji" aria-hidden="true">🌊</span><span class="org-type">Rivers &amp; wetlands</span></div>
+          <h4>Global Environment Centre (GEC)</h4>
+          <p>Focuses on rivers, peatlands and coastal ecosystems — community river care programmes and education that help stop litter at its source.</p>
+        </div>
+        <div class="org-card reveal" data-delay="1">
+          <div class="org-top"><span class="org-emoji" aria-hidden="true">🐬</span><span class="org-type">Marine research</span></div>
+          <h4>MareCet</h4>
+          <p>A local non-profit dedicated to the research and conservation of marine mammals such as dugongs and dolphins, and their habitats along Malaysia’s coasts.</p>
+        </div>
+        <div class="org-card reveal" data-delay="2">
+          <div class="org-top"><span class="org-emoji" aria-hidden="true">🐢</span><span class="org-type">Conservation</span></div>
+          <h4>WWF-Malaysia</h4>
+          <p>Runs marine and coastal conservation programmes around Malaysia, including turtle conservation, marine protected areas and education for young people.</p>
+        </div>
+      </div>
+      <p class="calc-note reveal" style="text-align:center;margin-top:1.1rem;">Organisation details are provided for general guidance only; check each organisation’s official channels for current activities and how to sign up.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a class="brand" href="index.html" aria-label="OceanEdu MY home">
+          <span class="brand-mark">
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M3.2 14.6c2.4-4.1 5.7-6 9.6-6 2.6 0 4.6.8 6.2 2.2-.4 3.3-3.1 6.4-7.4 6.4H3.2z" fill="#fff" opacity=".95"/>
+              <path d="M19 10.6c1.3-.9 2.2-2.1 2.6-3.7-1.7.2-3.1.8-4.2 1.9" stroke="#fff" stroke-width="1.6" stroke-linecap="round"/>
+              <circle cx="8.2" cy="13.3" r="1" fill="#0a7c93"/>
+            </svg>
+          </span>
+          <span class="brand-text">OceanEdu<span>MY</span></span>
+        </a>
+        <p>An interactive educational website about marine litter for Malaysian youth — because a cleaner ocean starts with understanding.</p>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul class="footer-links">
+          <li><a href="knowledge.html">Knowledge Base</a></li>
+          <li><a href="cases.html">Local Cases</a></li>
+          <li><a href="quiz.html">Interactive Quiz</a></li>
+          <li><a href="data.html">Data Visualisation</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Take Action</h4>
+        <ul class="footer-links">
+          <li><a href="action.html">Action Guide</a></li>
+          <li><a href="resources.html">Resource Centre</a></li>
+          <li><a href="action.html#pledge">Take the Pledge</a></li>
+          <li><a href="data.html#sources">Data Sources</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>SDG 14 · Life Below Water</h4>
+        <div class="sdg-badge">
+          <span class="sdg-num">14</span>
+          <div>
+            <strong>Life Below Water</strong>
+            <p>Conserve and sustainably use the oceans, seas and marine resources for sustainable development.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span data-year>2026</span> OceanEdu MY · Interactive marine litter education for Malaysian youth.</span>
+      <span>Figures are educational estimates — see <a href="data.html#sources">data sources</a>.</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" aria-label="Back to top">
+  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
+</button>
+
+<script src="assets/js/action.js"></script>
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>

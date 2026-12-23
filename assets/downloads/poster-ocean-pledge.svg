@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 850" width="600" height="850" role="img" aria-label="Infographic: My Ocean Pledge — ten small habits checklist">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#031d30"/>
+      <stop offset="0.55" stop-color="#075985"/>
+      <stop offset="1" stop-color="#0fa79f"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="850" fill="url(#bg)"/>
+  <circle cx="540" cy="70" r="130" fill="#ffffff" opacity="0.05"/>
+  <circle cx="40" cy="800" r="150" fill="#ffffff" opacity="0.05"/>
+
+  <text x="50" y="66" font-family="Poppins, Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="3" fill="#3fe0d0">OCEANEDU MY · INFOGRAPHIC 04</text>
+  <text x="50" y="124" font-family="Poppins, Segoe UI, Arial, sans-serif" font-size="44" font-weight="700" fill="#ffffff">My Ocean Pledge</text>
+  <text x="50" y="160" font-family="Poppins, Segoe UI, Arial, sans-serif" font-size="16" fill="#d7f3f6" opacity="0.9">Ten small habits. Tick them, share them, live them.</text>
+  <rect x="50" y="180" width="120" height="4" rx="2" fill="#ffe9a6"/>
+
+  <rect x="40" y="208" width="520" height="528" rx="30" fill="#ffffff"/>
+
+  <!-- checklist rows -->
+  <g font-family="Poppins, Segoe UI, Arial, sans-serif" font-size="16.5" fill="#0a2a40">
+    <rect x="72" y="240" width="24" height="24" rx="8" fill="none" stroke="#0fb5a6" stroke-width="2.5"/><text x="110" y="258">I bring my own water bottle</text>
+    <rect x="72" y="288" width="24" height="24" rx="8" fill="none" stroke="#0fb5a6" stroke-width="2.5"/><text x="110" y="306">I say no to plastic bags</text>
+    <rect x="72" y="336" width="24" height="24" rx="8" fill="none" stroke="#0fb5a6" stroke-width="2.5"/><text x="110" y="354">I refuse plastic straws</text>
+    <rect x="72" y="384" width="24" height="24" rx="8" fill="none" stroke="#0fb5a6" stroke-width="2.5"/><text x="110" y="402">I bring my own food container</text>
+    <rect x="72" y="432" width="24" height="24" rx="8" fill="none" stroke="#0fb5a6" stroke-width="2.5"/><text x="110" y="450">I dine in instead of takeaway</text>
+    <rect x="72" y="480" width="24" height="24" rx="8" fill="none" stroke="#0fb5a6" stroke-width="2.5"/><text x="110" y="498">I pick up 3 pieces of litter when I am out</text>
+    <rect x="72" y="528" width="24" height="24" rx="8" fill="none" stroke="#0fb5a6" stroke-width="2.5"/><text x="110" y="546">I sort and recycle my waste</text>
+    <rect x="72" y="576" width="24" height="24" rx="8" fill="none" stroke="#0fb5a6" stroke-width="2.5"/><text x="110" y="594">I choose products with less packaging</text>
+    <rect x="72" y="624" width="24" height="24" rx="8" fill="none" stroke="#0fb5a6" stroke-width="2.5"/><text x="110" y="642">I share one ocean fact with a friend</text>
+    <rect x="72" y="672" width="24" height="24" rx="8" fill="none" stroke="#0fb5a6" stroke-width="2.5"/><text x="110" y="690">I join a beach or river clean-up this year</text>
+  </g>
+
+  <line x1="72" y1="716" x2="528" y2="716" stroke="#d6ecf1" stroke-width="1.5"/>
+  <text x="72" y="726" font-family="Poppins, Segoe UI, Arial, sans-serif" font-size="12" fill="#5a7285"> </text>
+
+  <text x="50" y="776" font-family="Poppins, Segoe UI, Arial, sans-serif" font-size="15" font-weight="600" fill="#ffffff">Signed: _______________________     Date: ______________</text>
+  <text x="50" y="812" font-family="Poppins, Segoe UI, Arial, sans-serif" font-size="12" fill="#d7f3f6" opacity="0.85">Print this sheet, tick your promises, stick it on your wall — and take the pledge online in the Action Guide.</text>
+  <text x="50" y="832" font-family="Poppins, Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#ffffff">OceanEdu MY · Action Guide · SDG 14 Life Below Water</text>
+</svg>

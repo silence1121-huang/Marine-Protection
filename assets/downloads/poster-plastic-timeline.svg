@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 850" width="600" height="850" role="img" aria-label="Infographic: how long common items stay in the sea">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#031d30"/>
+      <stop offset="0.55" stop-color="#075985"/>
+      <stop offset="1" stop-color="#0fa79f"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="850" fill="url(#bg)"/>
+  <circle cx="540" cy="80" r="130" fill="#ffffff" opacity="0.05"/>
+  <circle cx="40" cy="800" r="140" fill="#ffffff" opacity="0.05"/>
+
+  <text x="50" y="66" font-family="Poppins, Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="3" fill="#3fe0d0">OCEANEDU MY · INFOGRAPHIC 03</text>
+  <text x="50" y="122" font-family="Poppins, Segoe UI, Arial, sans-serif" font-size="38" font-weight="700" fill="#ffffff">How long does it stay in the sea?</text>
+  <text x="50" y="156" font-family="Poppins, Segoe UI, Arial, sans-serif" font-size="15" fill="#d7f3f6" opacity="0.9">Estimated time for common items to break down (logarithmic scale)</text>
+  <rect x="50" y="176" width="120" height="4" rx="2" fill="#3fe0d0"/>
+
+  <rect x="40" y="210" width="520" height="500" rx="30" fill="#ffffff"/>
+
+  <!-- rows: label, bar, value -->
+  <g font-family="Poppins, Segoe UI, Arial, sans-serif">
+    <text x="62" y="260" font-size="15" font-weight="600" fill="#0a2a40">Paper ticket</text>
+    <rect x="62" y="270" width="18" height="16" rx="8" fill="#ffd166"/>
+    <text x="538" y="283" text-anchor="end" font-size="15" font-weight="700" fill="#075985">about 1 month</text>
+
+    <text x="62" y="334" font-size="15" font-weight="600" fill="#0a2a40">Cigarette butt</text>
+    <rect x="62" y="344" width="171" height="16" rx="8" fill="#ff9f6a"/>
+    <text x="538" y="357" text-anchor="end" font-size="15" font-weight="700" fill="#075985">1 – 5 years</text>
+
+    <text x="62" y="408" font-size="15" font-weight="600" fill="#0a2a40">Plastic bag</text>
+    <rect x="62" y="418" width="231" height="16" rx="8" fill="#ff7a59"/>
+    <text x="538" y="431" text-anchor="end" font-size="15" font-weight="700" fill="#075985">about 20 years</text>
+
+    <text x="62" y="482" font-size="15" font-weight="600" fill="#0a2a40">Foam cup</text>
+    <rect x="62" y="492" width="271" height="16" rx="8" fill="#b9a3ff"/>
+    <text x="538" y="505" text-anchor="end" font-size="15" font-weight="700" fill="#075985">about 50 years</text>
+
+    <text x="62" y="556" font-size="15" font-weight="600" fill="#0a2a40">Plastic bottle</text>
+    <rect x="62" y="566" width="368" height="16" rx="8" fill="#0fb5a6"/>
+    <text x="538" y="579" text-anchor="end" font-size="15" font-weight="700" fill="#075985">about 450 years</text>
+
+    <text x="62" y="630" font-size="15" font-weight="600" fill="#0a2a40">Fishing line</text>
+    <rect x="62" y="640" width="380" height="16" rx="8" fill="#0b7aa5"/>
+    <text x="538" y="653" text-anchor="end" font-size="15" font-weight="700" fill="#075985">about 600 years</text>
+  </g>
+  <line x1="62" y1="684" x2="538" y2="684" stroke="#d6ecf1" stroke-width="1.5" stroke-dasharray="4 5"/>
+  <text x="62" y="704" font-family="Poppins, Segoe UI, Arial, sans-serif" font-size="12.5" fill="#5a7285">Bars use a logarithmic scale so that both 1 month and 600 years fit on one chart.</text>
+  <text x="62" y="696" font-family="Poppins, Segoe UI, Arial, sans-serif" font-size="12.5" fill="#5a7285"> </text>
+
+  <rect x="40" y="732" width="520" height="44" rx="16" fill="#ffffff" opacity="0.14"/>
+  <text x="60" y="760" font-family="Poppins, Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#ffffff">Even after it “breaks down”, plastic becomes microplastics — it never truly disappears.</text>
+
+  <text x="50" y="800" font-family="Poppins, Segoe UI, Arial, sans-serif" font-size="12" fill="#d7f3f6" opacity="0.8">Source: NOAA and UNEP public education figures. Breakdown times vary with conditions; estimates only.</text>
+  <text x="50" y="820" font-family="Poppins, Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#ffffff">OceanEdu MY · Data Visualisation · SDG 14 Life Below Water</text>
+</svg>

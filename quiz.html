@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Interactive Quiz · OceanEdu MY</title>
+  <meta name="description" content="Test your knowledge of marine litter with ten quick questions, instant scoring, explanations and shareable results.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="quiz">
+
+<header class="site-header">
+  <div class="container nav-bar">
+    <a class="brand" href="index.html" aria-label="OceanEdu MY home">
+      <span class="brand-mark">
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path d="M3.2 14.6c2.4-4.1 5.7-6 9.6-6 2.6 0 4.6.8 6.2 2.2-.4 3.3-3.1 6.4-7.4 6.4H3.2z" fill="#fff" opacity=".95"/>
+          <path d="M19 10.6c1.3-.9 2.2-2.1 2.6-3.7-1.7.2-3.1.8-4.2 1.9" stroke="#fff" stroke-width="1.6" stroke-linecap="round"/>
+          <circle cx="8.2" cy="13.3" r="1" fill="#0a7c93"/>
+        </svg>
+      </span>
+      <span class="brand-text">OceanEdu<span>MY</span></span>
+    </a>
+    <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="primary-nav">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav-links" id="primary-nav" aria-label="Main navigation">
+      <a class="nav-link" data-nav="home" href="index.html">Home</a>
+      <a class="nav-link" data-nav="knowledge" href="knowledge.html">Knowledge</a>
+      <a class="nav-link" data-nav="cases" href="cases.html">Local Cases</a>
+      <a class="nav-link" data-nav="quiz" href="quiz.html">Quiz</a>
+      <a class="nav-link" data-nav="data" href="data.html">Data</a>
+      <a class="nav-link" data-nav="action" href="action.html">Action Guide</a>
+      <a class="nav-link" data-nav="resources" href="resources.html">Resources</a>
+      <a class="btn btn--primary btn--small nav-cta" href="quiz.html">Take the Quiz</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="page-hero">
+    <div class="bubbles" aria-hidden="true"></div>
+    <div class="container">
+      <nav class="crumbs" aria-label="Breadcrumb">
+        <a href="index.html">Home</a><span class="sep">/</span><span>Interactive Quiz</span>
+      </nav>
+      <h1>How well do you know our oceans?</h1>
+      <p>Ten multiple-choice questions. Answer, learn immediately why, and see your score at the end. No time limit — take it easy.</p>
+    </div>
+    <span class="hero-emoji" aria-hidden="true">🎯</span>
+    <div class="wave-bottom" aria-hidden="true">
+      <svg viewBox="0 0 1440 90" preserveAspectRatio="none"><path d="M0 40c120 20 240-20 360 0s240 30 360 10 240-30 360-10 240 20 360 0v50H0z" fill="#f1fbfd"/></svg>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="quiz-shell">
+        <!-- QUESTION STAGE -->
+        <div id="quizStage">
+          <div class="quiz-top">
+            <span>Question <strong id="qNow">1</strong> of <span id="qTotal">10</span></span>
+            <span id="qTag" class="tag tag--teal">Global picture</span>
+          </div>
+          <div class="progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="10" aria-valuenow="0" id="progressTrack">
+            <div class="progress-bar" id="progressBar"></div>
+          </div>
+          <div class="question-card">
+            <h2 id="qText">Loading question…</h2>
+            <div class="q-options" id="qOptions" role="group" aria-label="Answer options"></div>
+            <div class="q-feedback" id="qFeedback" role="status" aria-live="polite"></div>
+            <div class="quiz-actions">
+              <button class="btn btn--primary" id="qNext" type="button" hidden>Next question
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- RESULT STAGE -->
+        <div id="resultStage" hidden>
+          <div class="result-card">
+            <span class="eyebrow" style="justify-content:center;">Quiz complete</span>
+            <div class="score-ring" id="scoreRing" style="--p: 0">
+              <div class="score-inner">
+                <span class="score-num" id="scoreNum">0</span>
+                <span class="score-den">out of 10</span>
+              </div>
+            </div>
+            <h2 id="resultTitle">Ocean Learner</h2>
+            <p class="result-msg" id="resultMsg"></p>
+            <div class="share-row" id="shareRow"></div>
+            <div class="review-list" id="reviewList" aria-label="Answer review"></div>
+            <div class="result-actions">
+              <button class="btn btn--primary" id="retryBtn" type="button">Try again</button>
+              <a class="btn btn--outline" href="knowledge.html">Brush up on the facts</a>
+              <a class="btn btn--outline" href="action.html">Take action</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="quiz-side">
+        <div class="card info-card reveal">
+          <span class="icon-badge teal" aria-hidden="true">⚡</span>
+          <h3>Instant feedback</h3>
+          <p>Every answer comes with a short explanation, so you learn even when you guess.</p>
+        </div>
+        <div class="card info-card reveal" data-delay="1">
+          <span class="icon-badge violet" aria-hidden="true">📤</span>
+          <h3>Share your score</h3>
+          <p>Challenge your friends on WhatsApp or X — and start a conversation about cleaner oceans.</p>
+        </div>
+        <div class="card info-card reveal" data-delay="2">
+          <span class="icon-badge yellow" aria-hidden="true">🔁</span>
+          <h3>Retake anytime</h3>
+          <p>Questions are drawn from the Knowledge Base and Data pages — read, then try again.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a class="brand" href="index.html" aria-label="OceanEdu MY home">
+          <span class="brand-mark">
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M3.2 14.6c2.4-4.1 5.7-6 9.6-6 2.6 0 4.6.8 6.2 2.2-.4 3.3-3.1 6.4-7.4 6.4H3.2z" fill="#fff" opacity=".95"/>
+              <path d="M19 10.6c1.3-.9 2.2-2.1 2.6-3.7-1.7.2-3.1.8-4.2 1.9" stroke="#fff" stroke-width="1.6" stroke-linecap="round"/>
+              <circle cx="8.2" cy="13.3" r="1" fill="#0a7c93"/>
+            </svg>
+          </span>
+          <span class="brand-text">OceanEdu<span>MY</span></span>
+        </a>
+        <p>An interactive educational website about marine litter for Malaysian youth — because a cleaner ocean starts with understanding.</p>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul class="footer-links">
+          <li><a href="knowledge.html">Knowledge Base</a></li>
+          <li><a href="cases.html">Local Cases</a></li>
+          <li><a href="quiz.html">Interactive Quiz</a></li>
+          <li><a href="data.html">Data Visualisation</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Take Action</h4>
+        <ul class="footer-links">
+          <li><a href="action.html">Action Guide</a></li>
+          <li><a href="resources.html">Resource Centre</a></li>
+          <li><a href="action.html#pledge">Take the Pledge</a></li>
+          <li><a href="data.html#sources">Data Sources</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>SDG 14 · Life Below Water</h4>
+        <div class="sdg-badge">
+          <span class="sdg-num">14</span>
+          <div>
+            <strong>Life Below Water</strong>
+            <p>Conserve and sustainably use the oceans, seas and marine resources for sustainable development.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span data-year>2026</span> OceanEdu MY · Interactive marine litter education for Malaysian youth.</span>
+      <span>Figures are educational estimates — see <a href="data.html#sources">data sources</a>.</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" aria-label="Back to top">
+  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
+</button>
+
+<script src="assets/js/data-quiz.js"></script>
+<script src="assets/js/quiz.js"></script>
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>

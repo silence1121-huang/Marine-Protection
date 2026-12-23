@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 850" width="600" height="850" role="img" aria-label="Infographic: What is littering Malaysian beaches?">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#031d30"/>
+      <stop offset="0.55" stop-color="#075985"/>
+      <stop offset="1" stop-color="#0fa79f"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#3fe0d0"/>
+      <stop offset="1" stop-color="#ffe9a6"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="850" fill="url(#bg)"/>
+  <circle cx="540" cy="60" r="120" fill="#ffffff" opacity="0.05"/>
+  <circle cx="60" cy="790" r="150" fill="#ffffff" opacity="0.05"/>
+  <circle cx="520" cy="180" r="10" fill="#ffffff" opacity="0.18"/>
+  <circle cx="560" cy="120" r="5" fill="#ffffff" opacity="0.22"/>
+  <circle cx="30" cy="150" r="7" fill="#ffffff" opacity="0.15"/>
+
+  <text x="50" y="66" font-family="Poppins, Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="3" fill="#3fe0d0">OCEANEDU MY · INFOGRAPHIC 01</text>
+  <text x="50" y="122" font-family="Poppins, Segoe UI, Arial, sans-serif" font-size="36" font-weight="700" fill="#ffffff">What’s littering our beaches?</text>
+  <text x="50" y="156" font-family="Poppins, Segoe UI, Arial, sans-serif" font-size="15" fill="#d7f3f6" opacity="0.9">Composition of marine debris recorded on Malaysian beaches</text>
+  <rect x="50" y="176" width="120" height="4" rx="2" fill="url(#accent)"/>
+
+  <rect x="40" y="215" width="520" height="410" rx="30" fill="#ffffff"/>
+
+  <!-- doughnut chart: r=100, circumference 628.32 -->
+  <g transform="rotate(-90 175 420)">
+    <circle cx="175" cy="420" r="100" fill="none" stroke="#e3f3f7" stroke-width="36"/>
+    <circle cx="175" cy="420" r="100" fill="none" stroke="#0b7aa5" stroke-width="36" stroke-dasharray="188.5 439.82" stroke-dashoffset="0"/>
+    <circle cx="175" cy="420" r="100" fill="none" stroke="#0fb5a6" stroke-width="36" stroke-dasharray="150.8 477.52" stroke-dashoffset="-188.5"/>
+    <circle cx="175" cy="420" r="100" fill="none" stroke="#3fe0d0" stroke-width="36" stroke-dasharray="100.53 527.79" stroke-dashoffset="-339.3"/>
+    <circle cx="175" cy="420" r="100" fill="none" stroke="#ffd166" stroke-width="36" stroke-dasharray="62.83 565.49" stroke-dashoffset="-439.83"/>
+    <circle cx="175" cy="420" r="100" fill="none" stroke="#ff7a59" stroke-width="36" stroke-dasharray="56.55 571.77" stroke-dashoffset="-502.66"/>
+    <circle cx="175" cy="420" r="100" fill="none" stroke="#b9c9d4" stroke-width="36" stroke-dasharray="69.12 559.2" stroke-dashoffset="-559.21"/>
+  </g>
+  <text x="175" y="414" text-anchor="middle" font-family="Poppins, Segoe UI, Arial, sans-serif" font-size="30" font-weight="700" fill="#04263d">Top 6</text>
+  <text x="175" y="440" text-anchor="middle" font-family="Poppins, Segoe UI, Arial, sans-serif" font-size="13" fill="#5a7285">items = 100%</text>
+
+  <!-- legend -->
+  <g font-family="Poppins, Segoe UI, Arial, sans-serif" font-size="15" fill="#0a2a40">
+    <rect x="318" y="300" width="16" height="16" rx="5" fill="#0b7aa5"/><text x="344" y="313">Plastic bottles</text><text x="536" y="313" text-anchor="end" font-weight="700">30%</text>
+    <rect x="318" y="340" width="16" height="16" rx="5" fill="#0fb5a6"/><text x="344" y="353">Food packaging</text><text x="536" y="353" text-anchor="end" font-weight="700">24%</text>
+    <rect x="318" y="380" width="16" height="16" rx="5" fill="#3fe0d0"/><text x="344" y="393">Fishing gear</text><text x="536" y="393" text-anchor="end" font-weight="700">16%</text>
+    <rect x="318" y="420" width="16" height="16" rx="5" fill="#ffd166"/><text x="344" y="433">Cigarette butts</text><text x="536" y="433" text-anchor="end" font-weight="700">10%</text>
+    <rect x="318" y="460" width="16" height="16" rx="5" fill="#ff7a59"/><text x="344" y="473">Plastic bags</text><text x="536" y="473" text-anchor="end" font-weight="700">9%</text>
+    <rect x="318" y="500" width="16" height="16" rx="5" fill="#b9c9d4"/><text x="344" y="513">Other items</text><text x="536" y="513" text-anchor="end" font-weight="700">11%</text>
+  </g>
+  <text x="175" y="590" text-anchor="middle" font-family="Poppins, Segoe UI, Arial, sans-serif" font-size="12" fill="#5a7285">Indicative share by item type</text>
+
+  <!-- fact strip -->
+  <rect x="40" y="648" width="520" height="96" rx="24" fill="#ffffff" opacity="0.14"/>
+  <rect x="40" y="648" width="520" height="96" rx="24" fill="none" stroke="#ffffff" stroke-opacity="0.25"/>
+  <text x="66" y="684" font-family="Poppins, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="2" fill="#3fe0d0">DID YOU KNOW?</text>
+  <text x="66" y="710" font-family="Poppins, Segoe UI, Arial, sans-serif" font-size="16" fill="#ffffff">About 70% of marine debris on Malaysian beaches is plastic.</text>
+  <text x="66" y="731" font-family="Poppins, Segoe UI, Arial, sans-serif" font-size="13" fill="#d7f3f6" opacity="0.85">Department of Environment Malaysia, 2022</text>
+
+  <text x="50" y="790" font-family="Poppins, Segoe UI, Arial, sans-serif" font-size="12" fill="#d7f3f6" opacity="0.8">Source: Maritime Institute (2021); DOE Malaysia (2022). Shares are rounded and indicative for education.</text>
+  <text x="50" y="810" font-family="Poppins, Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#ffffff">OceanEdu MY · Learn more and take the quiz at the website</text>
+</svg>
